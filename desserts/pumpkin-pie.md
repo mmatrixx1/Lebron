@@ -21,7 +21,7 @@
 - 0.5 tsp ground cloves
 - 2 eggs
 -1 tsp of sugar
-
+-1 tsp of ginger
 ## Instructions
 
 - Mix dry ingredients

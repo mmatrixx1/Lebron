@@ -23,7 +23,7 @@
 -1 tsp of sugar
 -1 tsp of ginger
 ## Instructions
-
+-1 tsp of vegetable oil
 - Add pumpkin pulp
 - Smash manually until somehow homogeneous
 - Add eggs and blend
